@@ -14,12 +14,12 @@ x install copyparty
 
 ## Code insight
 
-Total: **95,072** lines of code across **278** files in the top 5 languages.
+Total: **95,083** lines of code across **278** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 46,685 | 1,837 | 9,744 | 156 |
-| JavaScript | 34,106 | 465 | 4,221 | 47 |
+| JavaScript | 34,117 | 470 | 4,230 | 47 |
 | Css | 5,898 | 52 | 323 | 11 |
 | Sh | 3,353 | 877 | 960 | 47 |
 | Html | 1,288 | 14 | 99 | 17 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.20.28` (2026-11-24)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-11-29
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 47,496 · **Forks**: 1,941 · **Open issues**: 1,056 · **Contributors**: 128
+- **Stars**: 47,500 · **Forks**: 1,943 · **Open issues**: 1,056 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 353 · **Merged PRs**: 224 · **Open PRs**: 34 · **Closed issues**: 818 · **Open issues**: 238 · **Commits**: 4849
+- **Releases**: 353 · **Merged PRs**: 224 · **Open PRs**: 34 · **Closed issues**: 818 · **Open issues**: 238 · **Commits**: 4851
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 2 | 1 | 4 | 8 | 8 |
-| last60d | 2026-09-30 | 4 | 6 | 6 | 13 | 17 | 18 |
-| 90d | 2026-08-31 | 7 | 8 | 6 | 26 | 22 | 65 |
-| last180d | 2026-06-02 | 12 | 27 | 10 | 82 | 34 | 217 |
-| 360d | 2025-12-04 | 30 | 100 | 20 | 274 | 87 | 596 |
-| last720d | 2024-12-09 | 79 | 207 | 34 | 724 | 233 | 1457 |
+| 30d | 2026-10-31 | 2 | 1 | 1 | 3 | 7 | 10 |
+| last60d | 2026-10-01 | 4 | 6 | 6 | 12 | 17 | 20 |
+| 90d | 2026-09-01 | 7 | 8 | 6 | 24 | 22 | 67 |
+| last180d | 2026-06-03 | 12 | 27 | 10 | 82 | 34 | 219 |
+| 360d | 2025-12-05 | 30 | 100 | 20 | 273 | 86 | 598 |
+| last720d | 2024-12-10 | 79 | 207 | 34 | 724 | 233 | 1459 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for copyparty lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:16:21Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:09:11Z._
