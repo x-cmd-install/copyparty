@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Code-Review** (2/10) — Found 6/30 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Token-Permissions** (-1/10) — No tokens found
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 47,500 · **Forks**: 1,943 · **Open issues**: 1,056 · **Contributors**: 128
+- **Stars**: 47,516 · **Forks**: 1,947 · **Open issues**: 1,058 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 353 · **Merged PRs**: 224 · **Open PRs**: 34 · **Closed issues**: 818 · **Open issues**: 238 · **Commits**: 4851
+- **Releases**: 353 · **Merged PRs**: 224 · **Open PRs**: 34 · **Closed issues**: 818 · **Open issues**: 240 · **Commits**: 4851
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 1 | 1 | 3 | 7 | 10 |
-| last60d | 2026-10-01 | 4 | 6 | 6 | 12 | 17 | 20 |
-| 90d | 2026-09-01 | 7 | 8 | 6 | 24 | 22 | 67 |
-| last180d | 2026-06-03 | 12 | 27 | 10 | 82 | 34 | 219 |
-| 360d | 2025-12-05 | 30 | 100 | 20 | 273 | 86 | 598 |
-| last720d | 2024-12-10 | 79 | 207 | 34 | 724 | 233 | 1459 |
+| 30d | 2026-11-01 | 2 | 1 | 1 | 2 | 8 | 10 |
+| last60d | 2026-10-02 | 4 | 6 | 6 | 12 | 19 | 20 |
+| 90d | 2026-09-02 | 7 | 8 | 6 | 24 | 24 | 67 |
+| last180d | 2026-06-04 | 12 | 27 | 10 | 81 | 36 | 219 |
+| 360d | 2025-12-06 | 30 | 99 | 20 | 272 | 87 | 598 |
+| last720d | 2024-12-11 | 79 | 207 | 34 | 723 | 235 | 1458 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for copyparty lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:09:11Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:32:13Z._
