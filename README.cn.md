@@ -14,14 +14,14 @@ x install copyparty
 
 ## 代码洞察
 
-合计: **95,083** 行代码（覆盖前 5 种语言、共 **278** 个文件）。
+合计: **95,125** 行代码（覆盖前 5 种语言、共 **278** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 46,685 | 1,837 | 9,744 | 156 |
-| JavaScript | 34,117 | 470 | 4,230 | 47 |
+| Python | 46,691 | 1,837 | 9,744 | 156 |
+| JavaScript | 34,158 | 470 | 4,233 | 47 |
 | Css | 5,898 | 52 | 323 | 11 |
-| Sh | 3,353 | 877 | 960 | 47 |
+| Sh | 3,349 | 880 | 960 | 47 |
 | Html | 1,288 | 14 | 99 | 17 |
 
 ## OpenSSF Scorecard 评分
@@ -41,42 +41,42 @@ x install copyparty
 
 ## 发布
 
-- **最新版本**: `v1.20.28` (2026-11-24)
-- **最近提交**: 2026-11-29
+- **最新版本**: `v1.20.29` (2026-12-04)
+- **最近提交**: 2026-12-04
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 47,545 · **Fork**: 1,948 · **开放 issue**: 1,059 · **贡献者**: 128
+- **Star**: 47,547 · **Fork**: 1,949 · **开放 issue**: 1,061 · **贡献者**: 128
 
 ## 累计统计
 
-- **发布数**: 353 · **已合并 PR**: 224 · **开放 PR**: 34 · **已关闭 issue**: 818 · **开放 issue**: 241 · **提交数**: 4851
+- **发布数**: 354 · **已合并 PR**: 224 · **开放 PR**: 34 · **已关闭 issue**: 822 · **开放 issue**: 239 · **提交数**: 4853
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 1 | 1 | 0 | 7 | 10 |
-| last60d | 2026-10-05 | 4 | 5 | 6 | 10 | 20 | 20 |
-| 90d | 2026-09-05 | 7 | 8 | 6 | 24 | 24 | 67 |
-| last180d | 2026-06-07 | 12 | 26 | 10 | 75 | 36 | 219 |
-| 360d | 2025-12-09 | 30 | 99 | 20 | 268 | 86 | 598 |
-| last720d | 2024-12-14 | 78 | 207 | 34 | 723 | 236 | 1454 |
+| 30d | 2026-11-05 | 3 | 1 | 1 | 4 | 5 | 12 |
+| last60d | 2026-10-06 | 5 | 5 | 6 | 13 | 17 | 22 |
+| 90d | 2026-09-06 | 8 | 8 | 6 | 28 | 22 | 69 |
+| last180d | 2026-06-08 | 13 | 26 | 10 | 78 | 34 | 221 |
+| 360d | 2025-12-10 | 31 | 99 | 20 | 270 | 84 | 600 |
+| last720d | 2024-12-15 | 79 | 207 | 34 | 726 | 234 | 1456 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [copyparty-1.20.28.tar.gz](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty-1.20.28.tar.gz) | 1.7 MiB | `native/unknown` |
-| [copyparty-1.20.28.zip](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty-1.20.28.zip) | 2.0 MiB | `other` |
-| [copyparty-en.py](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty-en.py) | 835.9 KiB | `other` |
-| [copyparty-en.pyz](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty-en.pyz) | 799.1 KiB | `other` |
-| [copyparty-sfx.py](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty-sfx.py) | 1.2 MiB | `other` |
-| [copyparty.exe](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty.exe) | 12.6 MiB | `other` |
-| [copyparty.pyz](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty.pyz) | 1.1 MiB | `other` |
-| [copyparty32.exe](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty32.exe) | 6.3 MiB | `other` |
-| [helptext.html](https://github.com/9001/copyparty/releases/download/v1.20.28/helptext.html) | 278.9 KiB | `other` |
+| [copyparty-1.20.29.tar.gz](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-1.20.29.tar.gz) | 1.7 MiB | `native/unknown` |
+| [copyparty-1.20.29.zip](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-1.20.29.zip) | 2.0 MiB | `other` |
+| [copyparty-en.py](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-en.py) | 836.3 KiB | `other` |
+| [copyparty-en.pyz](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-en.pyz) | 799.5 KiB | `other` |
+| [copyparty-sfx.py](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-sfx.py) | 1.2 MiB | `other` |
+| [copyparty.exe](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty.exe) | 12.6 MiB | `other` |
+| [copyparty.pyz](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty.pyz) | 1.1 MiB | `other` |
+| [copyparty32.exe](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty32.exe) | 6.3 MiB | `other` |
+| [helptext.html](https://github.com/9001/copyparty/releases/download/v1.20.29/helptext.html) | 278.9 KiB | `other` |
 
 ## 改进这些数据
 
@@ -87,4 +87,4 @@ copyparty 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T01:42:11Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T09:08:07Z._

@@ -14,14 +14,14 @@ x install copyparty
 
 ## Code insight
 
-Total: **95,083** lines of code across **278** files in the top 5 languages.
+Total: **95,125** lines of code across **278** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 46,685 | 1,837 | 9,744 | 156 |
-| JavaScript | 34,117 | 470 | 4,230 | 47 |
+| Python | 46,691 | 1,837 | 9,744 | 156 |
+| JavaScript | 34,158 | 470 | 4,233 | 47 |
 | Css | 5,898 | 52 | 323 | 11 |
-| Sh | 3,353 | 877 | 960 | 47 |
+| Sh | 3,349 | 880 | 960 | 47 |
 | Html | 1,288 | 14 | 99 | 17 |
 
 ## OpenSSF Scorecard
@@ -41,42 +41,42 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.20.28` (2026-11-24)
-- **Last commit**: 2026-11-29
+- **Latest**: `v1.20.29` (2026-12-04)
+- **Last commit**: 2026-12-04
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 47,545 · **Forks**: 1,948 · **Open issues**: 1,059 · **Contributors**: 128
+- **Stars**: 47,547 · **Forks**: 1,949 · **Open issues**: 1,061 · **Contributors**: 128
 
 ## Totals (cumulative)
 
-- **Releases**: 353 · **Merged PRs**: 224 · **Open PRs**: 34 · **Closed issues**: 818 · **Open issues**: 241 · **Commits**: 4851
+- **Releases**: 354 · **Merged PRs**: 224 · **Open PRs**: 34 · **Closed issues**: 822 · **Open issues**: 239 · **Commits**: 4853
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 1 | 1 | 0 | 7 | 10 |
-| last60d | 2026-10-05 | 4 | 5 | 6 | 10 | 20 | 20 |
-| 90d | 2026-09-05 | 7 | 8 | 6 | 24 | 24 | 67 |
-| last180d | 2026-06-07 | 12 | 26 | 10 | 75 | 36 | 219 |
-| 360d | 2025-12-09 | 30 | 99 | 20 | 268 | 86 | 598 |
-| last720d | 2024-12-14 | 78 | 207 | 34 | 723 | 236 | 1454 |
+| 30d | 2026-11-05 | 3 | 1 | 1 | 4 | 5 | 12 |
+| last60d | 2026-10-06 | 5 | 5 | 6 | 13 | 17 | 22 |
+| 90d | 2026-09-06 | 8 | 8 | 6 | 28 | 22 | 69 |
+| last180d | 2026-06-08 | 13 | 26 | 10 | 78 | 34 | 221 |
+| 360d | 2025-12-10 | 31 | 99 | 20 | 270 | 84 | 600 |
+| last720d | 2024-12-15 | 79 | 207 | 34 | 726 | 234 | 1456 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [copyparty-1.20.28.tar.gz](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty-1.20.28.tar.gz) | 1.7 MiB | `native/unknown` |
-| [copyparty-1.20.28.zip](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty-1.20.28.zip) | 2.0 MiB | `other` |
-| [copyparty-en.py](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty-en.py) | 835.9 KiB | `other` |
-| [copyparty-en.pyz](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty-en.pyz) | 799.1 KiB | `other` |
-| [copyparty-sfx.py](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty-sfx.py) | 1.2 MiB | `other` |
-| [copyparty.exe](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty.exe) | 12.6 MiB | `other` |
-| [copyparty.pyz](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty.pyz) | 1.1 MiB | `other` |
-| [copyparty32.exe](https://github.com/9001/copyparty/releases/download/v1.20.28/copyparty32.exe) | 6.3 MiB | `other` |
-| [helptext.html](https://github.com/9001/copyparty/releases/download/v1.20.28/helptext.html) | 278.9 KiB | `other` |
+| [copyparty-1.20.29.tar.gz](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-1.20.29.tar.gz) | 1.7 MiB | `native/unknown` |
+| [copyparty-1.20.29.zip](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-1.20.29.zip) | 2.0 MiB | `other` |
+| [copyparty-en.py](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-en.py) | 836.3 KiB | `other` |
+| [copyparty-en.pyz](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-en.pyz) | 799.5 KiB | `other` |
+| [copyparty-sfx.py](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-sfx.py) | 1.2 MiB | `other` |
+| [copyparty.exe](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty.exe) | 12.6 MiB | `other` |
+| [copyparty.pyz](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty.pyz) | 1.1 MiB | `other` |
+| [copyparty32.exe](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty32.exe) | 6.3 MiB | `other` |
+| [helptext.html](https://github.com/9001/copyparty/releases/download/v1.20.29/helptext.html) | 278.9 KiB | `other` |
 
 ## Improve this data
 
@@ -87,4 +87,4 @@ Install metadata for copyparty lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:42:10Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:08:06Z._
