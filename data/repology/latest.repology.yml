@@ -1,44 +1,11 @@
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: copyparty
-  binname: copyparty
-  visiblename: copyparty
-  version: 1.20.26
-  origversion: 1.20.26-1
-  status: outdated
-  summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: copyparty
-  binname: copyparty
-  visiblename: copyparty
-  version: 1.20.26
-  origversion: 1.20.26-1
-  status: outdated
-  summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: copyparty
-  binname: copyparty
-  visiblename: copyparty
-  version: 1.20.26
-  origversion: 1.20.26-1
-  status: outdated
-  summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
-  licenses:
-    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: copyparty
   binname: copyparty
   visiblename: copyparty
-  version: 1.20.16
-  origversion: 1.20.16-r0
-  status: outdated
+  version: 1.20.29
+  origversion: 1.20.29-r0
+  status: newest
   summary: File server but fancy
   maintainers:
     - lauren@selfisekai.rocks
@@ -49,9 +16,9 @@
   srcname: copyparty
   binname: copyparty-doc
   visiblename: copyparty-doc
-  version: 1.20.16
-  origversion: 1.20.16-r0
-  status: outdated
+  version: 1.20.29
+  origversion: 1.20.29-r0
+  status: newest
   summary: File server but fancy (documentation)
   maintainers:
     - lauren@selfisekai.rocks
@@ -62,9 +29,9 @@
   srcname: copyparty
   binname: copyparty-pyc
   visiblename: copyparty-pyc
-  version: 1.20.16
-  origversion: 1.20.16-r0
-  status: outdated
+  version: 1.20.29
+  origversion: 1.20.29-r0
+  status: newest
   summary: Precompiled Python bytecode for copyparty
   maintainers:
     - lauren@selfisekai.rocks
@@ -75,9 +42,9 @@
   srcname: copyparty
   binname: copyparty
   visiblename: copyparty
-  version: 1.20.27
-  origversion: 1.20.27-1
-  status: newest
+  version: 1.20.28
+  origversion: 1.20.28-1
+  status: outdated
   summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
   licenses:
     - MIT
@@ -88,8 +55,8 @@
     - copyparty-u2c
     - copyparty-partyfuse
   visiblename: copyparty
-  version: 1.20.26
-  origversion: 1.20.26-1.el10_3
+  version: 1.20.27
+  origversion: 1.20.27-1.el10_3
   status: outdated
   summary: Portable file server with many supported protocols
   licenses:
@@ -120,24 +87,8 @@
     - copyparty-u2c
     - copyparty-partyfuse
   visiblename: copyparty
-  version: 1.20.26
-  origversion: 1.20.26-1.fc44
-  status: outdated
-  summary: Portable file server with many supported protocols
-  licenses:
-    - MIT AND Apache-2.0 AND OFL-1.1
-  categories:
-    - Unspecified
-- repo: fedora_45
-  subrepo: updates
-  srcname: copyparty
-  binnames:
-    - copyparty
-    - copyparty-u2c
-    - copyparty-partyfuse
-  visiblename: copyparty
-  version: 1.20.26
-  origversion: 1.20.26-1.fc45
+  version: 1.20.27
+  origversion: 1.20.27-1.fc44
   status: outdated
   summary: Portable file server with many supported protocols
   licenses:
@@ -160,6 +111,22 @@
     - MIT AND Apache-2.0 AND OFL-1.1
   categories:
     - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: copyparty
+  binnames:
+    - copyparty
+    - copyparty-u2c
+    - copyparty-partyfuse
+  visiblename: copyparty
+  version: 1.20.27
+  origversion: 1.20.27-1.fc45
+  status: outdated
+  summary: Portable file server with many supported protocols
+  licenses:
+    - MIT AND Apache-2.0 AND OFL-1.1
+  categories:
+    - Unspecified
 - repo: fedora_rawhide
   subrepo: development
   srcname: copyparty
@@ -168,9 +135,9 @@
     - copyparty-u2c
     - copyparty-partyfuse
   visiblename: copyparty
-  version: 1.20.27
-  origversion: 1.20.27-1.fc46
-  status: newest
+  version: 1.20.28
+  origversion: 1.20.28-1.fc46
+  status: outdated
   summary: Portable file server with many supported protocols
   licenses:
     - MIT AND Apache-2.0 AND OFL-1.1
@@ -179,35 +146,9 @@
 - repo: gentoo_ovl_guru
   srcname: www-servers/copyparty
   visiblename: www-servers/copyparty
-  version: 1.20.26
-  origversion: 1.20.26-r3
-  status: outdated
-  summary: Easy-to-use, feature-packed, protable file server
-  maintainers:
-    - esteve.varela@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - www-servers
-- repo: gentoo_ovl_guru
-  srcname: www-servers/copyparty
-  visiblename: www-servers/copyparty
-  version: 1.20.26
+  version: 1.20.28
   origversion: null
   status: outdated
-  summary: Easy-to-use, feature-packed, protable file server
-  maintainers:
-    - esteve.varela@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - www-servers
-- repo: gentoo_ovl_guru
-  srcname: www-servers/copyparty
-  visiblename: www-servers/copyparty
-  version: 1.20.25
-  origversion: null
-  status: legacy
   summary: Easy-to-use, feature-packed, protable file server
   maintainers:
     - esteve.varela@gmail.com
@@ -226,40 +167,14 @@
 - repo: homebrew
   srcname: copyparty
   visiblename: copyparty
-  version: 1.20.27
+  version: 1.20.29
   origversion: null
   status: newest
   summary: Portable file server
 - repo: liguros_develop
   srcname: www-servers/copyparty
   visiblename: www-servers/copyparty
-  version: 1.20.25
-  origversion: null
-  status: legacy
-  summary: Easy-to-use, feature-packed, protable file server
-  maintainers:
-    - esteve.varela@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - www-servers
-- repo: liguros_develop
-  srcname: www-servers/copyparty
-  visiblename: www-servers/copyparty
-  version: 1.20.26
-  origversion: 1.20.26-r3
-  status: outdated
-  summary: Easy-to-use, feature-packed, protable file server
-  maintainers:
-    - esteve.varela@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - www-servers
-- repo: liguros_develop
-  srcname: www-servers/copyparty
-  visiblename: www-servers/copyparty
-  version: 1.20.26
+  version: 1.20.28
   origversion: null
   status: outdated
   summary: Easy-to-use, feature-packed, protable file server
@@ -269,6 +184,39 @@
     - MIT
   categories:
     - www-servers
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: copyparty
+  binname: copyparty
+  visiblename: copyparty
+  version: 1.20.26
+  origversion: 1.20.26-1
+  status: outdated
+  summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: copyparty
+  binname: copyparty
+  visiblename: copyparty
+  version: 1.20.28
+  origversion: 1.20.28-1
+  status: outdated
+  summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: copyparty
+  binname: copyparty
+  visiblename: copyparty
+  version: 1.20.28
+  origversion: 1.20.28-1
+  status: outdated
+  summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
+  licenses:
+    - MIT
 - repo: nix_stable_25_11
   srcname: copyparty
   visiblename: copyparty
@@ -303,10 +251,19 @@
     - OFL-1.1
     - ISC
     - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: copyparty
+  visiblename: copyparty
+  version: 1.20.28
+  origversion: null
+  status: outdated
+  summary: turn almost any device into a file server over http(s), webdav, ftp(s), and tftp
+  maintainers:
+    - nix-maint@shelvacu.com
 - repo: nix_unstable
   srcname: copyparty
   visiblename: copyparty
-  version: 1.20.26
+  version: 1.20.28
   origversion: null
   status: outdated
   summary: turn almost any device into a file server over http(s), webdav, ftp(s), and tftp
@@ -318,8 +275,8 @@
   binnames:
     - copyparty
   visiblename: copyparty
-  version: 1.20.26
-  origversion: 1.20.26-1mamba
+  version: 1.20.28
+  origversion: 1.20.28-1mamba
   status: legacy
   summary: File server with accelerated resumable uploads, dedup, WebDAV, FTP, TFTP, zeroconf, media indexer, thumbnails++
   maintainers:
@@ -334,8 +291,8 @@
   binnames:
     - copyparty
   visiblename: copyparty
-  version: 1.20.27
-  origversion: 1.20.27-1mamba
+  version: 1.20.29
+  origversion: 1.20.29-1mamba
   status: newest
   summary: File server with accelerated resumable uploads, dedup, WebDAV, FTP, TFTP, zeroconf, media indexer, thumbnails++
   maintainers:
@@ -344,17 +301,6 @@
     - MIT
   categories:
     - System/Libraries
-- repo: parabola
-  subrepo: extra
-  srcname: copyparty
-  binname: copyparty
-  visiblename: copyparty
-  version: 1.20.26
-  origversion: 1.20.26-1
-  status: outdated
-  summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
-  licenses:
-    - MIT
 - repo: rosa_13
   subrepo: contrib/release
   srcname: copyparty
