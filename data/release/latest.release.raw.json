@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1833157,
       "digest": "sha256:d69dbd060912f6dff92ccc86f2f2facd2e3272ccffaf18196af35e7d620c9f01",
-      "download_count": 247,
+      "download_count": 299,
       "created_at": "2026-12-04T23:18:58Z",
       "updated_at": "2026-12-04T23:18:59Z",
       "browser_download_url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-1.20.29.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2059004,
       "digest": "sha256:26a921a977dc690dfeb73c46250386ace5af408077fe0b71925c99259dc87005",
-      "download_count": 58,
+      "download_count": 67,
       "created_at": "2026-12-04T23:18:57Z",
       "updated_at": "2026-12-04T23:18:58Z",
       "browser_download_url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-1.20.29.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 856392,
       "digest": "sha256:c2cf5317895e39804f92841e0eb843534f4dd0e077ee84c028c41b11ef107432",
-      "download_count": 172,
+      "download_count": 198,
       "created_at": "2026-12-04T23:18:56Z",
       "updated_at": "2026-12-04T23:18:56Z",
       "browser_download_url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-en.py"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 818683,
       "digest": "sha256:2b3c8ea7dcedf2efb6c3d72de408af1768aaaf5b266ea384a21cdb0c5b2e4b0b",
-      "download_count": 55,
+      "download_count": 60,
       "created_at": "2026-12-04T23:18:55Z",
       "updated_at": "2026-12-04T23:18:56Z",
       "browser_download_url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-en.pyz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1208903,
       "digest": "sha256:2adc153759cd50f83e0a5ffb4d027122271aa2a52bc0e930a339821fd1cd17d2",
-      "download_count": 2027,
+      "download_count": 2549,
       "created_at": "2026-12-04T23:18:57Z",
       "updated_at": "2026-12-04T23:18:58Z",
       "browser_download_url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty-sfx.py"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 13232236,
       "digest": "sha256:8f8b1d1b5a7a85d7b0621749e0acd9bce1578ae92c6e595bf8d17f95ae522d8b",
-      "download_count": 717,
+      "download_count": 840,
       "created_at": "2026-12-04T23:18:51Z",
       "updated_at": "2026-12-04T23:18:54Z",
       "browser_download_url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1173600,
       "digest": "sha256:41c40c2e30a04c5b80a7c5d1a29440a1124787f81cba92aec7fb6c33867035d7",
-      "download_count": 76,
+      "download_count": 85,
       "created_at": "2026-12-04T23:18:56Z",
       "updated_at": "2026-12-04T23:18:57Z",
       "browser_download_url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty.pyz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 6640077,
       "digest": "sha256:f70da845be1f412bf79580c3b4278968191f1433a8b6e26e87dce5dd39290ec1",
-      "download_count": 127,
+      "download_count": 145,
       "created_at": "2026-12-04T23:18:54Z",
       "updated_at": "2026-12-04T23:18:55Z",
       "browser_download_url": "https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty32.exe"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 285634,
       "digest": "sha256:79766249b0c645646a4dc85b91f60d57150666ad3c20f4cc2a7b6df9d59388d1",
-      "download_count": 180,
+      "download_count": 225,
       "created_at": "2026-12-04T23:18:55Z",
       "updated_at": "2026-12-04T23:18:55Z",
       "browser_download_url": "https://github.com/9001/copyparty/releases/download/v1.20.29/helptext.html"
