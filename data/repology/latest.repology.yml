@@ -1,3 +1,13 @@
+- repo: slackbuilds
+  srcname: network/copyparty
+  visiblename: network/copyparty
+  version: 1.20.24
+  origversion: null
+  status: outdated
+  maintainers:
+    - matt.egger@gmail.com
+  categories:
+    - network
 - repo: alpine_edge
   subrepo: testing
   srcname: copyparty
@@ -42,12 +52,26 @@
   srcname: copyparty
   binname: copyparty
   visiblename: copyparty
-  version: 1.20.28
-  origversion: 1.20.28-1
-  status: outdated
+  version: 1.20.29
+  origversion: 1.20.29-1
+  status: newest
   summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
   licenses:
     - MIT
+- repo: terra_41
+  srcname: copyparty
+  binname: python3-copyparty
+  visiblename: python3-copyparty
+  version: 1.19.23
+  origversion: 1.19.23-1.fc41
+  status: outdated
+  summary: Portable, featureful, and fast file server
+  maintainers:
+    - dev@zackerthescar.com
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: epel_10
   srcname: copyparty
   binnames:
@@ -55,8 +79,8 @@
     - copyparty-u2c
     - copyparty-partyfuse
   visiblename: copyparty
-  version: 1.20.27
-  origversion: 1.20.27-1.el10_3
+  version: 1.20.28
+  origversion: 1.20.28-1.el10_3
   status: outdated
   summary: Portable file server with many supported protocols
   licenses:
@@ -87,8 +111,8 @@
     - copyparty-u2c
     - copyparty-partyfuse
   visiblename: copyparty
-  version: 1.20.27
-  origversion: 1.20.27-1.fc44
+  version: 1.20.28
+  origversion: 1.20.28-1.fc44
   status: outdated
   summary: Portable file server with many supported protocols
   licenses:
@@ -119,8 +143,8 @@
     - copyparty-u2c
     - copyparty-partyfuse
   visiblename: copyparty
-  version: 1.20.27
-  origversion: 1.20.27-1.fc45
+  version: 1.20.28
+  origversion: 1.20.28-1.fc45
   status: outdated
   summary: Portable file server with many supported protocols
   licenses:
@@ -211,9 +235,9 @@
   srcname: copyparty
   binname: copyparty
   visiblename: copyparty
-  version: 1.20.28
-  origversion: 1.20.28-1
-  status: outdated
+  version: 1.20.29
+  origversion: 1.20.29-1
+  status: newest
   summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
   licenses:
     - MIT
@@ -254,39 +278,23 @@
 - repo: nix_stable_26_11
   srcname: copyparty
   visiblename: copyparty
-  version: 1.20.28
+  version: 1.20.29
   origversion: null
-  status: outdated
+  status: newest
   summary: turn almost any device into a file server over http(s), webdav, ftp(s), and tftp
   maintainers:
     - nix-maint@shelvacu.com
 - repo: nix_unstable
   srcname: copyparty
   visiblename: copyparty
-  version: 1.20.28
+  version: 1.20.29
   origversion: null
-  status: outdated
+  status: newest
   summary: turn almost any device into a file server over http(s), webdav, ftp(s), and tftp
   maintainers:
     - nix-maint@shelvacu.com
 - repo: openmamba
   subrepo: base
-  srcname: copyparty
-  binnames:
-    - copyparty
-  visiblename: copyparty
-  version: 1.20.28
-  origversion: 1.20.28-1mamba
-  status: legacy
-  summary: File server with accelerated resumable uploads, dedup, WebDAV, FTP, TFTP, zeroconf, media indexer, thumbnails++
-  maintainers:
-    - silvan@openmamba.org
-  licenses:
-    - MIT
-  categories:
-    - System/Libraries
-- repo: openmamba
-  subrepo: devel-autodist
   srcname: copyparty
   binnames:
     - copyparty
@@ -317,34 +325,10 @@
     - MIT
   categories:
     - System/Servers
-- repo: slackbuilds
-  srcname: network/copyparty
-  visiblename: network/copyparty
-  version: 1.20.24
-  origversion: null
-  status: outdated
-  maintainers:
-    - matt.egger@gmail.com
-  categories:
-    - network
 - repo: terra_41
   srcname: copyparty
   binname: copyparty
   visiblename: copyparty
-  version: 1.19.23
-  origversion: 1.19.23-1.fc41
-  status: outdated
-  summary: Portable, featureful, and fast file server
-  maintainers:
-    - dev@zackerthescar.com
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: terra_41
-  srcname: copyparty
-  binname: python3-copyparty
-  visiblename: python3-copyparty
   version: 1.19.23
   origversion: 1.19.23-1.fc41
   status: outdated
