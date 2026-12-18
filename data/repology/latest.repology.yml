@@ -1,13 +1,24 @@
-- repo: slackbuilds
-  srcname: network/copyparty
-  visiblename: network/copyparty
-  version: 1.20.24
+- repo: homebrew
+  srcname: copyparty
+  visiblename: copyparty
+  version: 1.20.29
   origversion: null
+  status: newest
+  summary: Portable file server
+- repo: terra_rawhide
+  srcname: copyparty
+  binname: copyparty
+  visiblename: copyparty
+  version: 1.20.24
+  origversion: 1.20.24-1.fcrawhide
   status: outdated
+  summary: Portable, featureful, and fast file server
   maintainers:
-    - matt.egger@gmail.com
+    - dev@zackerthescar.com
+  licenses:
+    - MIT
   categories:
-    - network
+    - Unspecified
 - repo: alpine_edge
   subrepo: testing
   srcname: copyparty
@@ -58,20 +69,6 @@
   summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
   licenses:
     - MIT
-- repo: terra_41
-  srcname: copyparty
-  binname: python3-copyparty
-  visiblename: python3-copyparty
-  version: 1.19.23
-  origversion: 1.19.23-1.fc41
-  status: outdated
-  summary: Portable, featureful, and fast file server
-  maintainers:
-    - dev@zackerthescar.com
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: epel_10
   srcname: copyparty
   binnames:
@@ -188,13 +185,6 @@
   origversion: null
   status: outdated
   summary: Portable file server
-- repo: homebrew
-  srcname: copyparty
-  visiblename: copyparty
-  version: 1.20.29
-  origversion: null
-  status: newest
-  summary: Portable file server
 - repo: liguros_develop
   srcname: www-servers/copyparty
   visiblename: www-servers/copyparty
@@ -213,9 +203,9 @@
   srcname: copyparty
   binname: copyparty
   visiblename: copyparty
-  version: 1.20.26
-  origversion: 1.20.26-1
-  status: outdated
+  version: 1.20.29
+  origversion: 1.20.29-1
+  status: newest
   summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
   licenses:
     - MIT
@@ -224,9 +214,9 @@
   srcname: copyparty
   binname: copyparty
   visiblename: copyparty
-  version: 1.20.28
-  origversion: 1.20.28-1
-  status: outdated
+  version: 1.20.29
+  origversion: 1.20.29-1
+  status: newest
   summary: File server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, FTPS, zeroconf, media indexer, thumbnails++
   licenses:
     - MIT
@@ -325,6 +315,16 @@
     - MIT
   categories:
     - System/Servers
+- repo: slackbuilds
+  srcname: network/copyparty
+  visiblename: network/copyparty
+  version: 1.20.24
+  origversion: null
+  status: outdated
+  maintainers:
+    - matt.egger@gmail.com
+  categories:
+    - network
 - repo: terra_41
   srcname: copyparty
   binname: copyparty
@@ -339,12 +339,12 @@
     - MIT
   categories:
     - Unspecified
-- repo: terra_rawhide
+- repo: terra_41
   srcname: copyparty
-  binname: copyparty
-  visiblename: copyparty
-  version: 1.20.24
-  origversion: 1.20.24-1.fcrawhide
+  binname: python3-copyparty
+  visiblename: python3-copyparty
+  version: 1.19.23
+  origversion: 1.19.23-1.fc41
   status: outdated
   summary: Portable, featureful, and fast file server
   maintainers:
@@ -358,9 +358,9 @@
   srcname: copyparty
   binname: copyparty
   visiblename: copyparty
-  version: 1.20.26
-  origversion: 1.20.26_1
-  status: outdated
+  version: 1.20.29
+  origversion: 1.20.29_1
+  status: newest
   summary: Portable multi-protocol file server
   maintainers:
     - rayfadh@duck.com
