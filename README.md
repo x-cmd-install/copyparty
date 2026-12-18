@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 47,663 · **Forks**: 1,950 · **Open issues**: 1,066 · **Contributors**: 128
+- **Stars**: 47,668 · **Forks**: 1,950 · **Open issues**: 1,066 · **Contributors**: 128
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 3 | 0 | 3 | 4 | 6 | 9 |
-| last60d | 2026-10-18 | 3 | 5 | 6 | 12 | 16 | 14 |
-| 90d | 2026-09-18 | 6 | 7 | 9 | 26 | 22 | 48 |
-| last180d | 2026-06-20 | 13 | 23 | 13 | 73 | 35 | 211 |
-| 360d | 2025-12-22 | 29 | 95 | 22 | 254 | 79 | 544 |
-| last720d | 2024-12-27 | 77 | 207 | 37 | 730 | 234 | 1440 |
+| 30d | 2026-11-18 | 3 | 0 | 3 | 4 | 6 | 9 |
+| last60d | 2026-10-19 | 3 | 5 | 6 | 12 | 16 | 14 |
+| 90d | 2026-09-19 | 6 | 7 | 9 | 26 | 22 | 48 |
+| last180d | 2026-06-21 | 13 | 23 | 13 | 73 | 35 | 211 |
+| 360d | 2025-12-23 | 29 | 94 | 22 | 252 | 78 | 544 |
+| last720d | 2024-12-28 | 77 | 207 | 37 | 730 | 234 | 1439 |
 
 ## Release assets
 
@@ -79,6 +79,19 @@ Lowest-scoring checks:
 | [copyparty32.exe](https://github.com/9001/copyparty/releases/download/v1.20.29/copyparty32.exe) | 6.3 MiB | `other` |
 | [helptext.html](https://github.com/9001/copyparty/releases/download/v1.20.29/helptext.html) | 278.9 KiB | `other` |
 
+## Distribution status
+
+Reported by **28** distros on [repology.org](https://repology.org/project/copyparty). **12** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.20.29` | ✅ latest |
+| Homebrew | `1.20.29` | ✅ latest |
+| Fedora rawhide | `1.20.28` | ⚠️ outdated |
+| Nix unstable | `1.20.29` | ✅ latest |
+| Void | `1.20.29` | ✅ latest |
+| Alpine edge | `1.20.29` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for copyparty lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `copyparty` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +101,4 @@ Install metadata for copyparty lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T20:31:57Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:28:19Z._
