@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 47,696 · **Forks**: 1,949 · **Open issues**: 1,069 · **Contributors**: 128
+- **Stars**: 47,710 · **Forks**: 1,949 · **Open issues**: 1,069 · **Contributors**: 128
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 0 | 4 | 4 | 9 | 5 |
-| last60d | 2026-10-22 | 3 | 4 | 7 | 12 | 18 | 13 |
-| 90d | 2026-09-22 | 5 | 6 | 10 | 23 | 24 | 41 |
-| last180d | 2026-06-24 | 13 | 23 | 14 | 73 | 36 | 206 |
-| 360d | 2025-12-26 | 29 | 94 | 23 | 248 | 81 | 540 |
-| last720d | 2024-12-31 | 77 | 207 | 38 | 730 | 237 | 1439 |
+| 30d | 2026-11-22 | 3 | 0 | 4 | 4 | 9 | 5 |
+| last60d | 2026-10-23 | 3 | 4 | 7 | 11 | 18 | 13 |
+| 90d | 2026-09-23 | 5 | 6 | 10 | 23 | 24 | 41 |
+| last180d | 2026-06-25 | 13 | 23 | 14 | 73 | 36 | 206 |
+| 360d | 2025-12-27 | 29 | 94 | 23 | 247 | 80 | 540 |
+| last720d | 2025-01-01 | 77 | 207 | 38 | 730 | 237 | 1439 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for copyparty lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:42:04Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:49:26Z._
