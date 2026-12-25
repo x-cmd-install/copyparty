@@ -1,35 +1,22 @@
-- repo: homebrew
-  srcname: copyparty
-  visiblename: copyparty
-  version: 1.20.29
-  origversion: null
-  status: newest
-  summary: Portable file server
-- repo: terra_rawhide
+- repo: gnuguix
   srcname: copyparty
   binname: copyparty
   visiblename: copyparty
-  version: 1.20.24
-  origversion: 1.20.24-1.fcrawhide
+  version: 1.20.16
+  origversion: null
   status: outdated
-  summary: Portable, featureful, and fast file server
-  maintainers:
-    - dev@zackerthescar.com
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
+  summary: Portable file server
 - repo: alpine_edge
   subrepo: testing
   srcname: copyparty
   binname: copyparty
   visiblename: copyparty
   version: 1.20.29
-  origversion: 1.20.29-r0
+  origversion: 1.20.29-r1
   status: newest
   summary: File server but fancy
   maintainers:
-    - lauren@selfisekai.rocks
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT
 - repo: alpine_edge
@@ -38,11 +25,11 @@
   binname: copyparty-doc
   visiblename: copyparty-doc
   version: 1.20.29
-  origversion: 1.20.29-r0
+  origversion: 1.20.29-r1
   status: newest
   summary: File server but fancy (documentation)
   maintainers:
-    - lauren@selfisekai.rocks
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT
 - repo: alpine_edge
@@ -51,11 +38,11 @@
   binname: copyparty-pyc
   visiblename: copyparty-pyc
   version: 1.20.29
-  origversion: 1.20.29-r0
+  origversion: 1.20.29-r1
   status: newest
   summary: Precompiled Python bytecode for copyparty
   maintainers:
-    - lauren@selfisekai.rocks
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT
 - repo: arch
@@ -117,22 +104,6 @@
   categories:
     - Unspecified
 - repo: fedora_45
-  subrepo: release
-  srcname: copyparty
-  binnames:
-    - copyparty
-    - copyparty-u2c
-    - copyparty-partyfuse
-  visiblename: copyparty
-  version: 1.20.21
-  origversion: 1.20.21-1.fc45
-  status: legacy
-  summary: Portable file server with many supported protocols
-  licenses:
-    - MIT AND Apache-2.0 AND OFL-1.1
-  categories:
-    - Unspecified
-- repo: fedora_45
   subrepo: updates
   srcname: copyparty
   binnames:
@@ -143,6 +114,22 @@
   version: 1.20.28
   origversion: 1.20.28-1.fc45
   status: outdated
+  summary: Portable file server with many supported protocols
+  licenses:
+    - MIT AND Apache-2.0 AND OFL-1.1
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: release
+  srcname: copyparty
+  binnames:
+    - copyparty
+    - copyparty-u2c
+    - copyparty-partyfuse
+  visiblename: copyparty
+  version: 1.20.21
+  origversion: 1.20.21-1.fc45
+  status: legacy
   summary: Portable file server with many supported protocols
   licenses:
     - MIT AND Apache-2.0 AND OFL-1.1
@@ -177,13 +164,12 @@
     - MIT
   categories:
     - www-servers
-- repo: gnuguix
+- repo: homebrew
   srcname: copyparty
-  binname: copyparty
   visiblename: copyparty
-  version: 1.20.16
+  version: 1.20.29
   origversion: null
-  status: outdated
+  status: newest
   summary: Portable file server
 - repo: liguros_develop
   srcname: www-servers/copyparty
@@ -345,6 +331,20 @@
   visiblename: python3-copyparty
   version: 1.19.23
   origversion: 1.19.23-1.fc41
+  status: outdated
+  summary: Portable, featureful, and fast file server
+  maintainers:
+    - dev@zackerthescar.com
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: copyparty
+  binname: copyparty
+  visiblename: copyparty
+  version: 1.20.24
+  origversion: 1.20.24-1.fcrawhide
   status: outdated
   summary: Portable, featureful, and fast file server
   maintainers:
